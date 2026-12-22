@@ -1,0 +1,7 @@
+<device label="鼠标">
+  <match vid="1532" pid="007B"/>
+  <hid size="91" mode="feature" delay="20">
+    <step send="00 00 3F 00 00 00 02 07 80" checksum="xor" start="3" end="89" expect="00 02 3F ?? ?? ?? 02 07 80" level="10" max="255"/>
+    <step send="00 00 3F 00 00 00 02 07 84" checksum="xor" start="3" end="89" expect="00 02 3F ?? ?? ?? 02 07 84" charging="10" optional="true"/>
+  </hid>
+</device>

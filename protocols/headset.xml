@@ -1,0 +1,6 @@
+<device label="耳机">
+  <match vid="1038" pid="12E0" interface="MI_04"/>
+  <hid size="64" page="FFC0" input="64" output="64">
+    <step send="06 B0" expect="06 B0" level="6" max="8" charging="15" valid="2,8" on="2"/>
+  </hid>
+</device>

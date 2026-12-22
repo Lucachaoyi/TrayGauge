@@ -1,0 +1,6 @@
+<device label="键盘">
+  <match vid="258A" pid="024F"/>
+  <hid size="auto" page="FF02" usage="0002" input="7-65" output="19-65">
+    <step send="13 4A 01" checksum="sum" end="19" expect="13 4A" level="5" charging="6" shift="4"/>
+  </hid>
+</device>
